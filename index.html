@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta property="og:image" content="./img/profile_kje.JPG">
+  <meta property="og:image" content="./img/profile_old2.JPG">
   <meta http-equiv="Content-Type" content="text/html; charset=us-ascii">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jueun Kim</title>
@@ -65,6 +65,92 @@
       vertical-align: baseline;
     }
 
+    .experience-heading {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 0 0 24px;
+      font-family: Georgia, serif;
+      font-size: 2rem;
+      color: #1b2434;
+    }
+
+    .experience-heading::before {
+      content: "";
+      width: 6px;
+      height: 1.3em;
+      flex: none;
+      border-radius: 3px;
+      background: #0a2c67;
+    }
+
+    .experience-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .experience-card {
+      text-align: center;
+    }
+
+    .experience-logo {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 90px;
+      margin-bottom: 14px;
+    }
+
+    .experience-logo img {
+      max-width: 100%;
+      max-height: 90px;
+      object-fit: contain;
+    }
+
+    .experience-card--yonsei .experience-logo img {
+      width: 86px;
+      height: 86px;
+      object-fit: cover;
+      object-position: left;
+    }
+
+    .experience-card--purdue .experience-logo img {
+      max-width: 175px;
+    }
+
+    .experience-card--kaist .experience-logo img {
+      width: 190px;
+      height: 88px;
+      object-fit: cover;
+    }
+
+    .experience-role {
+      font-size: 1.1rem;
+      font-weight: 600;
+    }
+
+    .experience-school,
+    .experience-detail,
+    .experience-dates {
+      color: #667080;
+      line-height: 1.45;
+    }
+
+    .experience-school {
+      margin-top: 4px;
+      font-size: 1.05rem;
+    }
+
+    .experience-detail {
+      margin-top: 4px;
+    }
+
+    .experience-dates {
+      margin-top: 9px;
+      font-size: 0.95rem;
+    }
+
     .pub-image {
       position: relative;
     }
@@ -104,6 +190,42 @@
         width: 100% !important;
       }
     }
+
+    @media (max-width: 650px) {
+      .profile-table,
+      .profile-table tbody {
+        display: block;
+        width: 100%;
+      }
+
+      .profile-table tr {
+        display: flex;
+        flex-direction: column-reverse;
+      }
+
+      .profile-table td {
+        display: block;
+        width: 100%;
+      }
+
+      .profile-table .profile-spacer {
+        display: none;
+      }
+
+      .profile-table .profile-photo {
+        width: 180px;
+        margin: 0 auto 20px;
+      }
+
+      .experience-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+
+      .experience-heading {
+        font-size: 1.75rem;
+      }
+    }
   </style>
   <script type="text/javascript" src="js/hidebib.js"></script>
 </head>
@@ -120,39 +242,57 @@
 
     <tr>
       <td>
-        <table width="100%" align="center" border="0" cellspacing="0" cellpadding="0">
+        <table class="profile-table" width="100%" align="center" border="0" cellspacing="0" cellpadding="0">
           <tr>
             <td width="70%" valign="middle">
               I am an M.S. student in Artificial Intelligence at <a href="https://gsai.kaist.ac.kr/" target="_blank">KAIST AI</a>, advised by Prof. <a href="https://chulheeyun.github.io/" target="_blank">Chulhee Yun</a>.
               My recent research focuses on <strong>deep learning optimization</strong>, <strong>neural network learning dynamics (Edge of Stability)</strong>, and <strong>loss landscapes</strong>.
               <br><br>
-              I received my B.S. from <a href="https://www.yonsei.ac.kr/" target="_blank">Yonsei University</a> with a double major in <strong>Computer Science and Mathematics</strong>. I’m always open to collaborations on the edge of stability and deep learning optimization. Feel free to reach out!
+              I received my B.S. from <a href="https://www.yonsei.ac.kr/" target="_blank">Yonsei University</a> with a double major in <strong><a href="https://computing.yonsei.ac.kr/eng/eng2_1_a.php" target="_blank">Computer Science</a> and <a href="https://math.yonsei.ac.kr/math/index.do" target="_blank">Mathematics</a></strong>. I’m always open to collaborations on the edge of stability and deep learning optimization. Feel free to reach out!
               <br><br>
               <a href="mailto:jueunkim@kaist.ac.kr">Email</a> |
               <a href="https://github.com/kjeiun" target="_blank">GitHub</a> |
               <a href="./cv_1008.pdf" target="_blank">CV</a> |
               <a href="https://www.linkedin.com/in/jueun-kim-b22426a4" target="_blank">LinkedIn</a>&nbsp;|&nbsp;<a href="https://x.com/jueunkim_0525" target="_blank">X</a>
             </td>
-            <td width="3%" valign="top"></td>
-            <td width="27%" valign="top">
-              <img src="./img/profile.jpg" style="width: 100%; height: auto; object-fit: cover;" alt="Jueun Kim portrait">
+            <td class="profile-spacer" width="3%" valign="top"></td>
+            <td class="profile-photo" width="27%" valign="top">
+              <img src="./img/profile_old2.JPG" style="width: 100%; height: auto; object-fit: cover;" alt="Jueun Kim portrait">
             </td>
           </tr>
         </table>
         <br>
 
-        <table align="center">
-          <tr>
-            <td width="33%" align="center"><font size="3"><span class="strong">Yonsei University</span></font></td>
-            <td width="33%" align="center"><font size="3"><span class="strong">Purdue University</span></font></td>
-            <td width="33%" align="center"><font size="3"><span class="strong">KAIST AI</span></font></td>
-          </tr>
-          <tr>
-            <td width="33%" align="center"><font size="2">B.S. in CS, Math<br>2021-2026</font></td>
-            <td width="33%" align="center"><font size="2">Visiting Scholar<br>2023-2024</font></td>
-            <td width="33%" align="center"><font size="2">M.S. in AI<br>2026-</font></td>
-          </tr>
-        </table>
+        <section class="experiences" aria-labelledby="experiences-heading">
+          <h2 class="experience-heading" id="experiences-heading">Experiences</h2>
+          <div class="experience-grid">
+            <div class="experience-card experience-card--yonsei">
+              <a class="experience-logo" href="https://www.yonsei.ac.kr/" target="_blank" aria-label="Yonsei University">
+                <img src="./img/institutions/yonsei.png" alt="Yonsei University logo">
+              </a>
+              <div class="experience-role">B.S. in Computer Science &amp; Mathematics</div>
+              <div class="experience-school">Yonsei University</div>
+              <div class="experience-dates">Mar 2021 - Feb 2026</div>
+            </div>
+            <div class="experience-card experience-card--purdue">
+              <a class="experience-logo" href="https://www.purdue.edu/" target="_blank" aria-label="Purdue University">
+                <img src="./img/institutions/PU-V-Full-RGB.svg" alt="Purdue University logo">
+              </a>
+              <div class="experience-role">Visiting Scholar</div>
+              <div class="experience-school">Purdue University</div>
+              <div class="experience-dates">Dec 2023 - Feb 2024</div>
+            </div>
+            <div class="experience-card experience-card--kaist">
+              <a class="experience-logo" href="https://gsai.kaist.ac.kr/" target="_blank" aria-label="KAIST AI">
+                <img src="./img/institutions/kaist.gif" alt="KAIST logo">
+              </a>
+              <div class="experience-role">M.S. in Artificial Intelligence</div>
+              <div class="experience-school">KAIST AI</div>
+              <div class="experience-detail">Advisor: <a href="https://chulheeyun.github.io/" target="_blank">Prof. Chulhee Yun</a></div>
+              <div class="experience-dates">Mar 2026 - Present</div>
+            </div>
+          </div>
+        </section>
         <br>
 
         <table width="100%" align="center" border="0" cellspacing="0" cellpadding="0">
