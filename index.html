@@ -46,15 +46,6 @@
       font-weight: 600;
     }
 
-    .news-table td {
-      font-size: 1rem;
-      font-weight: 400;
-    }
-
-    .highlight {
-      font-weight: 600;
-    }
-
     .name-ko {
       font-family: "Noto Sans KR", sans-serif;
       font-size: 1.25rem;
@@ -92,37 +83,6 @@
 
     .experience-card {
       text-align: center;
-    }
-
-    .experience-logo {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      height: 90px;
-      margin-bottom: 14px;
-    }
-
-    .experience-logo img {
-      max-width: 100%;
-      max-height: 90px;
-      object-fit: contain;
-    }
-
-    .experience-card--yonsei .experience-logo img {
-      width: 86px;
-      height: 86px;
-      object-fit: cover;
-      object-position: left;
-    }
-
-    .experience-card--purdue .experience-logo img {
-      max-width: 175px;
-    }
-
-    .experience-card--kaist .experience-logo img {
-      width: 190px;
-      height: 88px;
-      object-fit: cover;
     }
 
     .experience-role {
@@ -246,7 +206,7 @@
           <tr>
             <td width="70%" valign="middle">
               I am an M.S. student in Artificial Intelligence at <a href="https://gsai.kaist.ac.kr/" target="_blank">KAIST AI</a>, advised by Prof. <a href="https://chulheeyun.github.io/" target="_blank">Chulhee Yun</a>.
-              My recent research focuses on <strong>deep learning optimization</strong>, <strong>neural network learning dynamics (Edge of Stability)</strong>, and <strong>loss landscapes</strong>.
+              My research focuses on <strong>deep learning optimization</strong>, <strong>neural network learning dynamics</strong>, and <strong>loss landscapes</strong>. My recent work centers on the <strong>Edge of Stability</strong> and <strong>optimization for language model pretraining</strong>.
               <br><br>
               I received my B.S. from <a href="https://www.yonsei.ac.kr/" target="_blank">Yonsei University</a> with a double major in <strong><a href="https://computing.yonsei.ac.kr/eng/eng2_1_a.php" target="_blank">Computer Science</a> and <a href="https://math.yonsei.ac.kr/math/index.do" target="_blank">Mathematics</a></strong>. I’m always open to collaborations on the edge of stability and deep learning optimization. Feel free to reach out!
               <br><br>
@@ -266,64 +226,25 @@
         <section class="experiences" aria-labelledby="experiences-heading">
           <h2 class="experience-heading" id="experiences-heading">Experiences</h2>
           <div class="experience-grid">
-            <div class="experience-card experience-card--yonsei">
-              <a class="experience-logo" href="https://www.yonsei.ac.kr/" target="_blank" aria-label="Yonsei University">
-                <img src="./img/institutions/yonsei.png" alt="Yonsei University logo">
-              </a>
+            <div class="experience-card">
               <div class="experience-role">B.S. in Computer Science &amp; Mathematics</div>
-              <div class="experience-school">Yonsei University</div>
+              <div class="experience-school"><a href="https://www.yonsei.ac.kr/" target="_blank">Yonsei University</a></div>
               <div class="experience-dates">Mar 2021 - Feb 2026</div>
             </div>
-            <div class="experience-card experience-card--purdue">
-              <a class="experience-logo" href="https://www.purdue.edu/" target="_blank" aria-label="Purdue University">
-                <img src="./img/institutions/PU-V-Full-RGB.svg" alt="Purdue University logo">
-              </a>
+            <div class="experience-card">
               <div class="experience-role">Visiting Scholar</div>
-              <div class="experience-school">Purdue University</div>
+              <div class="experience-school"><a href="https://www.purdue.edu/" target="_blank">Purdue University</a></div>
               <div class="experience-dates">Dec 2023 - Feb 2024</div>
             </div>
-            <div class="experience-card experience-card--kaist">
-              <a class="experience-logo" href="https://gsai.kaist.ac.kr/" target="_blank" aria-label="KAIST AI">
-                <img src="./img/institutions/kaist.gif" alt="KAIST logo">
-              </a>
+            <div class="experience-card">
               <div class="experience-role">M.S. in Artificial Intelligence</div>
-              <div class="experience-school">KAIST AI</div>
+              <div class="experience-school"><a href="https://gsai.kaist.ac.kr/" target="_blank">KAIST AI</a></div>
               <div class="experience-detail">Advisor: <a href="https://chulheeyun.github.io/" target="_blank">Prof. Chulhee Yun</a></div>
               <div class="experience-dates">Mar 2026 - Present</div>
             </div>
           </div>
         </section>
         <br>
-
-        <table width="100%" align="center" border="0" cellspacing="0" cellpadding="0">
-          <tr>
-            <td>
-              <h2 style="font-size: 1.375rem; font-weight: 600;">News</h2>
-            </td>
-          </tr>
-        </table>
-
-        <table class="news-table" width="100%" align="center" border="0" style="text-align: justify">
-          <colgroup>
-            <col width="15%">
-            <col width="85%">
-          </colgroup>
-          <tbody>
-            <tr>
-              <td valign="top" align="center"><strong>September 2026</strong></td>
-              <td><span class="highlight">AMUSE</span> was accepted to <span class="highlight">NeurIPS 2026 as a Spotlight</span> paper. I will present it in Sydney 🇦🇺 this December.</td>
-            </tr>
-            <tr>
-              <td valign="top" align="center"><strong>June 2026</strong></td>
-              <td><span class="highlight">AMUSE</span> was accepted to HiLD at ICML 2026.</td>
-            </tr>
-            <tr>
-              <td valign="top" align="center"><strong>May 2026</strong></td>
-              <td><span class="highlight">AMUSE: Anytime Muon with Stable Gradient Evaluation</span> was published on arXiv.</td>
-            </tr>
-
-          </tbody>
-        </table>
 
         <table width="100%" align="center" border="0" cellspacing="0" cellpadding="0" style="margin-top: 12px;">
           <tr>
@@ -356,46 +277,6 @@
   note={Spotlight; also accepted to the High-dimensional Learning Dynamics Workshop at ICML 2026},
   year={2026}
 }</pre></div>
-            </td>
-          </tr>
-        </table>
-
-        <table width="100%" align="center" border="0" cellspacing="0" cellpadding="0" style="margin-top: 12px;">
-          <tr>
-            <td width="100%" valign="middle">
-              <h2 style="font-size: 1.375rem; font-weight: 600;">Projects</h2>
-            </td>
-          </tr>
-        </table>
-
-        <table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
-          <tr class="pub-row">
-            <td width="35%">
-              <div class="pub-image">
-                <img src="./img/posts/rgbslam.gif" alt="RGB-SLAM with Depth Estimation" width="100%" style="border-style: none">
-              </div>
-            </td>
-            <td valign="top" width="65%">
-              <span class="heading">RGB-SLAM with Depth Estimation</span><br>
-              <strong>Jueun Kim</strong><br>
-              <em>Research Project, Purdue University</em>, 2023-2024<br>
-              Worked on dense visual SLAM and modified the RGB-D model architecture into RGB visual SLAM, removing the requirement for depth data.
-            </td>
-          </tr>
-
-          <tr class="pub-row">
-            <td width="35%">
-              <div class="pub-image">
-                <img src="./img/posts/meetable_page.png" alt="Meetable" width="100%" style="border-style: none">
-              </div>
-            </td>
-            <td valign="top" width="65%">
-              <a href="https://meetable.site/" target="_blank"><span class="heading">Meetable</span></a><br>
-              <strong>Jueun Kim</strong><br>
-              <em>Frontend Project</em>, 2023-2024<br>
-              Developed a website for making appointments among many people and managing a personal calendar.
-              <br>
-              <a href="https://meetable.site/" target="_blank">Project Page</a>
             </td>
           </tr>
         </table>
